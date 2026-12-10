@@ -6,6 +6,8 @@ eyes blink, glance around, breathe and react to your touch — happy when you pe
 angry when you overdo it, sad and sleepy when you ignore them. Hold the touch pad for a
 fingerprint-style **mood scan** with lights and sound.
 
+[![Build — close-up of the OLED eyes, touch sensor, buzzer and LED](images/build_closeup.jpg)](images/build_closeup.jpg)
+
 * * *
 
 ## ✨ Features
@@ -52,6 +54,15 @@ fingerprint-style **mood scan** with lights and sound.
 | **Passive Buzzer** | (+) / (−) | **D8** / GND | Sound & mood tones |
 | **Red LED** | (+) Anode | **D6** | Connect a **220 Ω resistor** in series |
 | | (−) Cathode | GND | — |
+
+### Build photos
+
+|  |  |
+| :-: | :-: |
+| [![Build — close-up of the eyes](images/build_closeup.jpg)](images/build_closeup.jpg) | [![Build — red LED mood glow](images/build_led_glow.jpg)](images/build_led_glow.jpg) |
+| [![Build — full setup with Arduino UNO](images/build_overview.jpg)](images/build_overview.jpg) | [![Build — powered over USB, happy eyes](images/build_usb_happy.jpg)](images/build_usb_happy.jpg) |
+| _Close-up — OLED eyes, touch sensor, buzzer & LED_ | _Red LED mood glow lighting the board_ |
+| _Full breadboard setup with Arduino UNO_ | _Powered over USB — happy eyes after petting_ |
 
 * * *
 
@@ -104,6 +115,7 @@ In the Arduino IDE (**Sketch → Include Library → Manage Libraries**), instal
 
 ```
 Desktop Pet Bot/
+├── images/              # Build photos
 ├── mini-eye-touch.ino   # Firmware: eye physics, moods, touch, buzzer, LED
 └── README.md
 ```
