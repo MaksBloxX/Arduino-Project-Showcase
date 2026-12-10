@@ -43,17 +43,17 @@ fingerprint-style **mood scan** with lights and sound.
 | 220 Ω resistor | 1 |
 | Breadboard + jumper wires | 1 set |
 
-### Circuit Connections (Wiring)
+### Wiring
 
-| Component | Pin | Arduino UNO Pin | Note |
-| --- | --- | --- | --- |
-| **OLED 0.96" (I2C)** | VCC / GND | 5V / GND | — |
-| | SDA / SCL | **A4** / **A5** | Uno's fixed I2C pins |
-| **Touch Sensor (Red/TTP223)** | VCC / GND | 5V / GND | — |
-| | I/O (SIG) | **D2** | — |
-| **Passive Buzzer** | (+) / (−) | **D8** / GND | Sound & mood tones |
-| **Red LED** | (+) Anode | **D6** | Connect a **220 Ω resistor** in series |
-| | (−) Cathode | GND | — |
+| Component | Arduino UNO pin |
+| --- | --- |
+| OLED 0.96" **SDA** | A4 |
+| OLED 0.96" **SCL** | A5 |
+| Touch sensor (TTP223) **SIG** | D2 |
+| Passive buzzer (+) | D8 |
+| Red LED (via 220 Ω) | D6 |
+| OLED / touch sensor VCC | 5V |
+| OLED / touch / buzzer / LED GND | GND |
 
 ### Build photos
 
